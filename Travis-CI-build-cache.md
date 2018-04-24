@@ -1,0 +1,15 @@
+Set `script: true` in `.travis.yml`.
+
+Replace `DESCRIPTION` with:
+
+```
+Package: wormbase
+Title: TRAVIS BIOCONDUCTOR CACHE
+Description: TRAVIS BIOCONDUCTOR CACHE
+Version: 0.0.9000
+Depends:
+    R (>= 3.4)
+Imports:
+    BiocGenerics,
+    S4Vectors
+```
