@@ -1,1 +1,1 @@
-Welcome to the wormbase wiki!
+https://steinbaugh.com/wormbase
